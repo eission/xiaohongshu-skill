@@ -5,7 +5,6 @@ description: |
   适用场景：发布图文、发布视频、仅启动测试浏览器、获取登录二维码、首页推荐抓取、搜索笔记、评论互动、抓取内容数据。
 metadata:
   trigger: 发布内容到小红书
-  source: Angiin/Post-to-xhs
 ---
 
 # Post-to-xhs
